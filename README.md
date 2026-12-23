@@ -15,3 +15,9 @@ Sube los archivos a un repositorio propio. En Settings → Pages, selecciona Dep
 
 ## Tecnología
 HTML, CSS y JavaScript nativos. Los datos se guardan en el navegador cuando corresponde. No requiere claves ni servicios externos.
+
+## Novedades v2
+
+- Organización radial automática y búsqueda de nodos.
+- Exportación de imagen PNG e importación JSON.
+- Mejor detección de los límites del nodo, atajos y colocación inicial.
