@@ -21,3 +21,10 @@ HTML, CSS y JavaScript nativos. Los datos se guardan en el navegador cuando corr
 - Organización radial automática y búsqueda de nodos.
 - Exportación de imagen PNG e importación JSON.
 - Mejor detección de los límites del nodo, atajos y colocación inicial.
+
+## Novedades v3
+
+- Ordenamiento jerárquico desde un nodo y listado de conceptos conectados.
+- Duplicar conceptos y cambiar su forma.
+- Exportación a esquema Markdown.
+- Tema claro/oscuro independiente, con preferencia local.
