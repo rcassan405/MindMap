@@ -32,3 +32,9 @@ HTML, CSS y JavaScript nativos. Los datos se guardan en el navegador cuando corr
 ## Versión 4
 
 Búsqueda de ruta mínima mediante BFS y análisis de conceptos alcanzables.
+
+## Versión 5
+
+Detección automática de componentes conexos y conceptos aislados.
+
+Biblioteca de hasta 12 espacios locales: Mapas y conexiones. Carga y deshacer carga.
