@@ -28,3 +28,7 @@ HTML, CSS y JavaScript nativos. Los datos se guardan en el navegador cuando corr
 - Duplicar conceptos y cambiar su forma.
 - Exportación a esquema Markdown.
 - Tema claro/oscuro independiente, con preferencia local.
+
+## Versión 4
+
+Búsqueda de ruta mínima mediante BFS y análisis de conceptos alcanzables.
